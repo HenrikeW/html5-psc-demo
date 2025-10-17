@@ -1,0 +1,21 @@
+.plot-choice-container{
+  display: flex;
+  justify-content: center;
+}
+
+.plot-container {
+  display: flex
+}
+
+.plot {
+  flex-grow: 1;
+  background-color: darkgrey;
+  margin: 0 1rem;
+  display: flex;
+  justify-content: end;
+}
+
+.download {
+  padding: 0 1.7em 0 2.25em;
+  margin: 0.25em;
+}
